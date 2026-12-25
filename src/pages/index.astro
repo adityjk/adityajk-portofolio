@@ -6,6 +6,7 @@ import About from "@/sections/About.astro";
 import Pricing from "@/sections/Pricing.astro";
 import SelectedWorks from "@/sections/SelectedWorks.astro";
 import Footer from "@/sections/Footer.astro";
+import { works } from "@/data/works";
 
 const title =
   "Aditya Jauhari Khazindar · Independent Web Developer, WordPress Dev";
@@ -39,6 +40,21 @@ const schema = {
         "https://www.linkedin.com/in/aditya-jauhari-kazindar-2b680633a/",
       ],
       knowsAbout: ["Web development", "WordPress", "Front-end development", "Next.js", "TypeScript", "PostgreSQL"],
+    },
+    {
+      "@type": "ItemList",
+      name: "Selected works",
+      itemListElement: works.map((work) => ({
+        "@type": "ListItem",
+        position: work.number,
+        item: {
+          "@type": "CreativeWork",
+          name: work.title,
+          url: work.link,
+          description: work.description,
+          dateCreated: String(work.year),
+        },
+      })),
     },
   ],
 };

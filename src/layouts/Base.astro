@@ -10,7 +10,7 @@ interface Props {
 const { title, description } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url).toString();
-const ogImage = new URL("/images/profile_1.jpeg", Astro.site ?? Astro.url).toString();
+const ogImage = new URL("/images/og.png", Astro.site ?? Astro.url).toString();
 ---
 
 <!doctype html>
@@ -33,6 +33,8 @@ const ogImage = new URL("/images/profile_1.jpeg", Astro.site ?? Astro.url).toStr
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="en_US" />
 
     <meta name="twitter:card" content="summary_large_image" />
