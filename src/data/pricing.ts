@@ -22,9 +22,9 @@ export const pricing: PricingItem[] = [
 	},
 	{
 		number: 3,
-		title: "System Website",
+		title: "Web Application",
 		price: "Starting from Rp 5.000.000",
 		description:
-			"A fully editable WordPress site with a custom theme, ready for you to manage content independently.",
+			"A custom web app with login, dashboards, and reports, built with Next.js, TypeScript, and Postgres.",
 	},
 ];
